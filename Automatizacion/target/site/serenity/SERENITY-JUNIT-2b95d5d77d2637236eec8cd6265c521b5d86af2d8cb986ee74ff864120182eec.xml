@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><testsuite errors="1" failures="0" name="automatizacion de rest api - pom" skipped="0" tests="1" time="0.94" timestamp="2024-05-22 05:09:37"><testcase name="consultar un usuario con metodo get"><error type="java.lang.ExceptionInInitializerError"/><system-err>null&#13;
+net.serenitybdd.rest.utils.RestDecorationHelper.decorate(RestDecorationHelper.java:20)&#13;
+net.serenitybdd.rest.SerenityRest.fetchRequestSpecification(SerenityRest.java:233)&#13;
+net.serenitybdd.rest.SerenityRest.given(SerenityRest.java:220)&#13;
+com.unac.restinteractions.RestInteractions.executionGetToken(RestInteractions.java:16)&#13;
+com.unac.apis.GoRestApi.executionGetToken(GoRestApi.java:15)&#13;
+com.unac.stepsdefinitions.GetGoRestStepsdefinitions.seConsultaUnEndpointEspecificoPorId(GetGoRestStepsdefinitions.java:17)&#13;
+✽.se consulta un endpoint especifico "public/v2/users/" por id "6920261"(file:///C:/Calidad%20de%20software/Automatizacion/src/test/resources/com/unac/get_go_rest.feature:8)&#13;
+</system-err></testcase></testsuite>
